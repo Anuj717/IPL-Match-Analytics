@@ -90,6 +90,10 @@ root/
 ---
 
 ## ✨ Authors
-- **Aditya Wadkar** - [@AdityaWadkar](https://www.github.com/AdityaWadkar)
+- **# IPL Match Analytics Dashboard
 
-🌟 *Don't forget to give this repository a star if you found it helpful!* 🌟
+Developed by Anuj Dubey
+
+A machine learning and data analytics project that predicts IPL match outcomes using historical IPL data and interactive visualizations built with Streamlit.**
+
+Inspired by open-source IPL prediction projects and further customized with additional analytics, UI improvements, and model enhancements.
